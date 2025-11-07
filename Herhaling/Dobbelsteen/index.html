@@ -1,30 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-        <h1>D&D Caracter</h1>
-        <div id="str"></div>
-        <div id="dex"></div>
-        <div id="wis"></div>
-        <div id="int"></div>
-        <div id="con"></div>
+    <h1>D&D Caracter</h1>
+    <div id="str"></div>
+    <div id="dex"></div>
+    <div id="wis"></div>
+    <div id="int"></div>
+    <div id="con"></div>
 </body>
 <script>
-    function Rolldice(){
-    return Math.ceil(Math.random() * 6);
+    function Rolldice() {
+        return Math.ceil(Math.random() * 6);
     }
-    function RollStat(){
+    function RollStat() {
         let d1 = Rolldice();
         let d2 = Rolldice();
         let d3 = Rolldice();
         let d4 = Rolldice();
-        
+
         let low = Math.min(d1, d2, d3, d4);
-        let sum = d1+d2+d3+d4 - low;
+        let sum = d1 + d2 + d3 + d4 - low;
         return sum;
     }
     console.log(RollStat())
@@ -32,22 +34,28 @@
     let strStat = RollStat();
     strE1.innerText = "STR: " + strStat;
 
-        let dexE1 = document.getElementById("dex");
+    let dexE1 = document.getElementById("dex");
     let dexStat = RollStat();
     dexE1.innerText = "DEX: " + dexStat;
 
-        let wisE1 = document.getElementById("wis");
+    let wisE1 = document.getElementById("wis");
     let wisStat = RollStat();
     wisE1.innerText = "WIS: " + wisStat;
 
-        let intE1 = document.getElementById("int");
+    let intE1 = document.getElementById("int");
     let intStat = RollStat();
     intE1.innerText = "INT: " + intStat;
 
-        let conE1 = document.getElementById("con");
+    let conE1 = document.getElementById("con");
     let conStat = RollStat();
     conE1.innerText = "STR: " + conStat;
-    
+
+
+
+
+
+
 
 </script>
+
 </html>
